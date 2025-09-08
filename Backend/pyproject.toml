@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "humanize-ai"
+version = "0.1.0"
+description = ""
+authors = ["Raviteja Maddi <maddiraviteja8@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.12, <= 3.12.99"
+fastapi = "0.104.1"
+uvicorn = "0.24.0"
+python-multipart = "0.0.6"
+requests = "2.31.0"
+pydantic = {extras = ["email"], version = "^2.11.7"}
+python-dotenv = "1.0.0"
+pydantic-settings = "2.0.3"
+python-jose = {version = "3.3.0", extras = ["cryptography"]}
+alembic = "^1.16.5"
+psycopg2-binary = "^2.9.10"
+boto3 = "^1.40.25"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
